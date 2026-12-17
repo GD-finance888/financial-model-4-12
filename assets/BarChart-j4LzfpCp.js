@@ -1,0 +1,1 @@
+import{c as e,f as t,o as n,p as r,s as i}from"./use-mobile-DoN3NYCG.js";var a=n({chartName:`BarChart`,GraphicalChild:r,defaultTooltipEventType:`axis`,validateTooltipEventTypes:[`axis`,`item`],axisComponents:[{axisType:`xAxis`,AxisComp:e},{axisType:`yAxis`,AxisComp:i}],formatAxisMap:t});export{a as t};
